@@ -1,0 +1,7 @@
+# ModelSim project and cache files
+*.mpf
+*.cr.mti
+*.wlf
+*.bak
+work/
+vsim_stacktrace.vstf
